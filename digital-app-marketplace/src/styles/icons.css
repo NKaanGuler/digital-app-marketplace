@@ -1,0 +1,231 @@
+.app-icon {
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 22px;
+  font-weight: 800;
+  flex-shrink: 0;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.app-icon-brand svg,
+.app-icon-img img {
+  display: block;
+}
+
+.app-icon-img img {
+  border-radius: 10px;
+  object-fit: contain;
+}
+
+.avatar {
+  border-radius: 50%;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.avatar-fallback {
+  background: linear-gradient(135deg, #8b5cf6, #3b82f6);
+  color: white;
+  font-size: 28px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.avatar-img {
+  border: 3px solid white;
+  box-shadow: var(--shadow);
+  background: white;
+}
+
+.avatar-social {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid white;
+  box-shadow: var(--shadow);
+}
+
+.profile-header {
+  position: relative;
+}
+
+.provider-badge {
+  position: absolute;
+  left: 48px;
+  top: 48px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid white;
+}
+
+.social-btn-brand {
+  color: white;
+  box-shadow: var(--shadow);
+}
+
+.social-btn-brand:hover {
+  transform: scale(1.08);
+  filter: brightness(1.08);
+}
+
+.social-btn-brand:active {
+  transform: scale(0.96);
+}
+
+.favorite-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #9ca3af;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.favorite-btn--active {
+  color: #ef4444;
+  background: #fef2f2;
+}
+
+.compare-toggle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-muted);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.compare-toggle--active {
+  color: var(--purple);
+  background: #ede9fe;
+}
+
+.app-card-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+.compare-bar {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 16px;
+  background: white;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  z-index: 19;
+}
+
+.compare-bar-apps {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.compare-bar-chip {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #f3f4f6;
+  padding: 4px 8px 4px 4px;
+  border-radius: var(--radius-pill);
+}
+
+.compare-bar-chip button {
+  color: var(--text-muted);
+  display: flex;
+}
+
+.compare-bar-hint {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.compare-bar-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(90deg, #8b5cf6, #3b82f6);
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.compare-bar-btn--disabled {
+  opacity: 0.5;
+  background: #e5e7eb;
+  color: #9ca3af;
+}
+
+.compare-bar-clear {
+  font-size: 12px;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.ai-insight-card {
+  background: linear-gradient(135deg, rgba(139, 92, 246, 0.12), rgba(59, 130, 246, 0.1));
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.ai-insight-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.ai-insight-header h3 {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.ai-insight-sparkle {
+  color: var(--purple);
+}
+
+.ai-insight-score {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--purple);
+}
+
+.ai-insight-card p {
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--text);
+}
+
+.ai-insight-footer {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 11px;
+  color: var(--text-muted);
+}

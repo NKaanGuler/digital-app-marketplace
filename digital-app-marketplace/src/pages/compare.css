@@ -1,0 +1,89 @@
+.compare-screen .screen-content {
+  padding-top: 64px;
+}
+
+.compare-back {
+  margin-bottom: 12px;
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.compare-card {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: var(--radius-md);
+  padding: 16px 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  position: relative;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.compare-card--winner {
+  box-shadow: 0 0 0 2px #8b5cf6;
+  transform: scale(1.02);
+}
+
+.compare-winner-badge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 9px;
+  font-weight: 700;
+  background: linear-gradient(90deg, #8b5cf6, #3b82f6);
+  color: white;
+  padding: 4px 8px;
+  border-radius: var(--radius-pill);
+}
+
+.compare-card h3 {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.compare-cat {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.compare-stat {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.compare-downloads {
+  font-size: 10px;
+  color: var(--text-muted);
+}
+
+.compare-view-btn {
+  font-size: 12px;
+  padding: 8px 12px;
+  margin-top: 4px;
+}
+
+.compare-verdict {
+  margin-bottom: 16px;
+}
+
+.compare-verdict h3 {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.compare-verdict p {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
